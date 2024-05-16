@@ -16,8 +16,8 @@
 3. [インターフェース](../wiki/ソフトウェア#3-インターフェース)  
 
 ## OS イメージ
-* [OS イメージ](../wiki/OSイメージ/RaspberryPiOS)
-* [OS イメージ（Legacy）](../wiki/OSイメージ/RaspberryPiOS（Legacy）)
+* [OS イメージ](../wiki/OSイメージ/RaspberryPiOS#OSイメージ)
+* [OS イメージ（Legacy）](../wiki/OSイメージ/RaspberryPiOS（Legacy）#OSイメージ)
 
 ## その他
 * [動作確認済み SIM](../wiki/その他#動作確認済み-sim)
