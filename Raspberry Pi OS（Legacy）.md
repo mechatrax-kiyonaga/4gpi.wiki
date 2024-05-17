@@ -17,18 +17,15 @@ OS には Raspberry Pi OS (Raspbian) Legacy を採用し、4GPi の動作に必�
 Legacy 版 OS のイメージファイルは次のリンク先からダウンロードできます。  
 https://mechatrax.com/data/4gpi-legacy/
 
-## 初期ログイン情報カード
-4GPi 用 microSD カードに付属している初期ログイン情報カードの .pdf ファイルを公開しています。  
-次のリンクから直接ファイルをダウンロードできます。  
-[初期ログイン情報カード](../raw/main/os-legacy/login.pdf)  
-4gpi-bullseye-lite-20220711 以降のリリースでは初期ログインユーザーが設定されていません。  
-Raspberry Pi OS と同様の手順でユーザーの追加を行ってください。  
-
 ## リリースノート
 詳細についてはリリースノートのリンク先を参照してください。  
 [リリースノート](https://github.com/mechatrax/4gpi/blob/main/os-legacy/Readme.md)
 
 ## その他
-ansible を使用して同等の環境を構築することもできます。  
-詳細はリンク先を参照してください。  
+* 20220711 以前のリリースでは、初回ログインに初期ログイン情報カードのユーザー名とパスワードを使用してください。  
+次のリンクから直接ファイルをダウンロードできます。  
+[初期ログイン情報カード](../raw/main/os/login.pdf)  
+
+* ansible を使用して同等の環境を構築できます。  
+詳細は次のリンク先を参照してください。  
 https://github.com/mechatrax/ansible-mechatrax-playbook
