@@ -22,3 +22,6 @@
 ## その他
 * [動作確認済み SIM](../wiki/その他#動作確認済み-sim)
 * [接続設定](../wiki/その他#接続設定)
+
+## 互換性情報
+* [Raspberry Pi 5](../wiki/Raspberry-Pi-5)
