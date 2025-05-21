@@ -1,5 +1,5 @@
-OS イメージの詳細については、以下のリンク先をご参照ください。  
+OS イメージの詳細は、以下のリンク先を参照してください。  
 
 * [Raspberry Pi OS](../wiki/Raspberry-Pi-OS)
 
-* [Raspberry Pi OS（Legacy）](../wiki/Raspberry-Pi-OS（Legacy）)
+* [Raspberry Pi OS (Legacy)](../wiki/Raspberry-Pi-OS-Legacy)

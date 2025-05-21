@@ -10,18 +10,18 @@
 ## ソフトウェア
 1. [セットアップ](../wiki/ソフトウェア#1-セットアップ)  
   1.1 [リポジトリの追加](../wiki/ソフトウェア#11-リポジトリの追加)  
-  1.2 [NetworkManagerの有効化](../wiki/ソフトウェア#12-NetworkManagerの有効化)  
+  1.2 [NetworkManager の有効化（一部の OS バージョンのみ対象）](../wiki/ソフトウェア#12-NetworkManagerの有効化一部の-os-バージョンのみ対象)  
   1.3 [パッケージのインストール](../wiki/ソフトウェア#13-パッケージのインストール)  
 2. [パッケージ](../wiki/ソフトウェア#2-パッケージ)  
 3. [インターフェース](../wiki/ソフトウェア#3-インターフェース)  
 
 ## OS イメージ
-* [OSイメージ](../wiki/Raspberry-Pi-OS)
-* [OSイメージ（Legacy）](../wiki/Raspberry-Pi-OS（Legacy）)
+* [Raspberry Pi OS](../wiki/Raspberry-Pi-OS)  
+* [Raspberry Pi OS（Legacy）](../wiki/Raspberry-Pi-OS-Legacy)  
 
 ## その他
-* [動作確認済み SIM](../wiki/その他#動作確認済み-sim)
-* [接続設定](../wiki/その他#接続設定)
+* [動作確認済み SIM](../wiki/その他#動作確認済み-sim)  
+* [接続設定](../wiki/その他#接続設定)  
 
-## 互換性情報
-* [Raspberry Pi 5](../wiki/Raspberry-Pi-5)
+## [互換性情報](../wiki/互換性情報)
+* [Raspberry Pi 5](../wiki/Raspberry-Pi-5)  
